@@ -1,0 +1,6 @@
+name: hospitals_project
+version: "1.0"
+profile: hospitals_project
+models:
+  hospitals_project:
+    +materialized: table

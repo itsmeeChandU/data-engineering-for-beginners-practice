@@ -1,0 +1,7 @@
+hospitals_project:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: hospitals.duckdb
+      threads: 1

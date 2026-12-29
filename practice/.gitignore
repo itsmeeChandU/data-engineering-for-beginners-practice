@@ -1,0 +1,5 @@
+course.duckdb
+course.duckdb.wal
+__pycache__/
+log/night.log
+arriving/stock.*
