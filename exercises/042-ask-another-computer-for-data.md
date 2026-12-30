@@ -23,6 +23,14 @@ If something else appears, look at "What goes wrong most often" on the page [Get
 
 Computer: You need two terminal windows, both in `de-course/server`.
 
+On Windows, type this line in the second window before you begin. Nothing is printed, and that's right. A Mac doesn't need it.
+
+```text
+export MSYS_NO_PATHCONV=1
+```
+
+Without it, Git Bash takes `/rates` for a folder on your computer, and `ask.py` stops with an error that names `InvalidURL`. The line counts until you close the window.
+
 1. In the first, type `python practice_server.py`. It runs on your own computer, so nobody else is bothered.
 2. In the second, type `python ask.py /rates`, then the same with `/busy`, `/too-fast` and `/ratse`. The last one is a typing mistake, on purpose.
 3. One of these answers is treated wrongly. Which one, and what does the program waste?
