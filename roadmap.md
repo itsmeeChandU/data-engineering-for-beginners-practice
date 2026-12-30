@@ -8,15 +8,19 @@ A data engineer makes sure that a number arrives, on time, and that it's right. 
 
 The work asks for SQL, some Python, and patience with other people's files. You need none of it to begin here.
 
+## What you work with
+
+You'll work in SQL, on a small database called DuckDB. Git keeps your versions, dbt builds your tables, and a little Python loads the files. All of it runs on your own computer.
+
 ## The whole path, and why
 
-| | You learn | Why it's here |
-|---|---|---|
-| 1 | [Read and ask](#1-read-and-ask) | What is one row? |
-| 2 | [Keep it, and join it](#2-keep-it-and-join-it) | A wrong join gives no error |
-| 3 | [Make it reliable for others](#3-make-it-reliable-for-others) | Others build on it |
-| 4 | [Load it every night](#4-load-it-every-night) | It will happen twice |
-| 5 | [Keep it running, and show it](#5-keep-it-running-and-show-it) | The quiet mistake costs more |
+| | You learn | You work with | Why it's here |
+|---|---|---|---|
+| 1 | [Read and ask](#1-read-and-ask) | SQL, DuckDB, CSV files | What is one row? |
+| 2 | [Keep it, and join it](#2-keep-it-and-join-it) | Git, Python, SQL | A wrong join gives no error |
+| 3 | [Make it reliable for others](#3-make-it-reliable-for-others) | dbt, SQL, Git | Others build on it |
+| 4 | [Load it every night](#4-load-it-every-night) | SQL, Python | It will happen twice |
+| 5 | [Keep it running, and show it](#5-keep-it-running-and-show-it) | SQL, DuckDB | The quiet mistake costs more |
 
 ### 1. Read and ask
 
