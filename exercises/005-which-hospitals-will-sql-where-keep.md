@@ -1,6 +1,6 @@
 # 5. Which hospitals will SQL WHERE keep?
 
-Ask a table questions · 6:11 · video: soon on YouTube
+Ask a table questions · 6:11 · [watch the video](https://youtu.be/WOhR8qFGK3E)
 
 Eight hospitals lie on the table, and a query asks each one the same question. You say who stays and who goes before the computer does, and you meet the answer with no rows in it.
 

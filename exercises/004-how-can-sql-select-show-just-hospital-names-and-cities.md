@@ -1,6 +1,6 @@
 # 4. How can SQL SELECT show just hospital names and cities?
 
-Ask a table questions · 5:41 · video: soon on YouTube
+Ask a table questions · 5:41 · [watch the video](https://youtu.be/N34Pjg9O8lU)
 
 Five columns stand in a hospital table and you want two of them. You write your first query, change one word at a time, and learn to recognise a forgotten comma.
 

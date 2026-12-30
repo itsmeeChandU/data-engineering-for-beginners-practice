@@ -1,12 +1,12 @@
 # Data engineering for beginners: the exercises
 
-This repository holds the exercises, the solutions and everything you need to run them. The videos are on YouTube. Watch one, open its page here, and do the task on your own computer.
+This repository holds the exercises, the solutions and everything you need to run them. The videos are on YouTube, in [this playlist](https://www.youtube.com/playlist?list=PLXIMMfijWeUs). They're being added in order, a few every day. Watch one, open its page here, and do the task on your own computer.
 
 **Set up once:** download [practice.zip](https://github.com/itsmeeChandU/data-engineering-for-beginners-practice/releases/latest/download/practice.zip) and follow [the setup page](setup/1-get-ready.md). Your copy is yours: nothing you do changes anybody else's.
 
 A bakery sells as much as on any Tuesday, and its screen shows twice the money. Somebody has to find out why, and make sure that it doesn't happen again. That's the work you learn here, on your own computer.
 
-**Begin here.** Read the [roadmap](roadmap.md): what the work is, and why each part is in the course. Then do the first exercise.
+**Begin here.** Watch the [welcome](https://youtu.be/4mhBHhMeEvY) and the [roadmap](https://youtu.be/Xn8NMxOtX8g), or read [the roadmap](roadmap.md): what the work is, and why each part is in the course. Then do the first exercise.
 
 **For whom.** You can use a computer, and you've never written a program or a query. If you've never opened a terminal, start here all the same: the setup page shows every step.
 

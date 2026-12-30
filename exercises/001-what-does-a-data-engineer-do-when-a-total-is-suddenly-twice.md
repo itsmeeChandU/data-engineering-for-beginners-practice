@@ -1,6 +1,6 @@
 # 1. What does a data engineer do when a total is suddenly twice as high?
 
-Meet the data · 6:28 · video: soon on YouTube
+Meet the data · 6:28 · [watch the video](https://youtu.be/dwsAp6ZZZ-A)
 
 Rosa's bakery sold what it sells on any Tuesday, and the screen says twice as much. You follow the number back to the place where the rows are kept, and see what a data engineer is there for.
 

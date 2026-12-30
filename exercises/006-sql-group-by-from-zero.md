@@ -1,6 +1,6 @@
 # 6. SQL GROUP BY, from zero
 
-Ask a table questions · 8:06 · video: soon on YouTube
+Ask a table questions · 8:06 · [watch the video](https://youtu.be/frcdGAWF6ME)
 
 Emma's kitchen needs to know how many of each dish to cook. You sort the orders into piles, count each pile, and find out why no name fits on a pile of soup.
 

@@ -1,6 +1,6 @@
 # 3. Why does the terminal count one extra line in this CSV file?
 
-Meet the data · 5:09 · video: soon on YouTube
+Meet the data · 5:09 · [watch the video](https://youtu.be/ZCL_v23ej3I)
 
 The computer says 5,420, the file holds 5,419 hospitals, and nobody made a mistake. With five short commands you find a file, look at its top and count its lines.
 

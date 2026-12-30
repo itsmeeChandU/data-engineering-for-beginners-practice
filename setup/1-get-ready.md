@@ -1,5 +1,7 @@
 # Get ready
 
+[Watch these steps as a video](https://youtu.be/CEGCDuckSOU): what to install, and how to run an exercise.
+
 Do this page before "Why does the terminal count one extra line in this CSV file?", the third video. The first two need only paper.
 
 You don't have to know anything beforehand. You'll download a folder, install one or two programs with ordinary installers, and then type a few lines into a window that may be new to you. After each step you see what a right result looks like. If yours looks the same, go on. If it doesn't, look at the part "What goes wrong most often" before you try anything else.

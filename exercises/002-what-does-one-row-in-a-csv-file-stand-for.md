@@ -1,6 +1,6 @@
 # 2. What does one row in a CSV file stand for?
 
-Meet the data · 5:51 · video: soon on YouTube
+Meet the data · 5:51 · [watch the video](https://youtu.be/GeDOTFd7nqQ)
 
 A receipt, a hospital list and a list of patients who came back: all three are rows and columns, and in each a row means something else. Finish one sentence before you count, and the count can't fool you.
 
