@@ -1,6 +1,6 @@
 # 46. Is the file finished?
 
-Data from outside · 5:24 · video: soon on YouTube
+Data from outside · 5:24 · [watch the video](https://youtu.be/e4IEFYQWOvM)
 
 At three minutes past two the file ends in a clean, whole line, and more than a hundred rows are still on their way. You learn to wait for the sender's own sign, and to check the number that stands in it.
 

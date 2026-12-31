@@ -1,6 +1,6 @@
 # 55. Two apart, forty-eight open
 
-Keep it running · 5:12 · video: soon on YouTube
+Keep it running · 5:12 · [watch the video](https://youtu.be/EknuJjY5ekA)
 
 Ten thousand payments, and the two totals differ by two lines. It would be easy to look for two. Line by line there are forty-eight, because what one side lacks hides what the other side lacks.
 

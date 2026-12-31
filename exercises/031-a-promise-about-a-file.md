@@ -1,6 +1,6 @@
 # 31. A promise about a file
 
-Work that other people rely on · 7:08 · video: soon on YouTube
+Work that other people rely on · 7:08 · [watch the video](https://youtu.be/ojqC4BJPAPE)
 
 Three promises about a hospital file are written so that a computer can check them. Two hold. The third breaks on eight rows of a carefully kept list, and you decide who has to change: the file or the promise.
 

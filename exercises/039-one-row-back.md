@@ -1,6 +1,6 @@
 # 39. One row back
 
-Money, and work that runs every night · 6:20 · video: soon on YouTube
+Money, and work that runs every night · 6:20 · [watch the video](https://youtu.be/HvMzKGfZlWg)
 
 Every quarter has a rate, and the question is how much it moved since the one before. You let each row look at its neighbour, and find out that "before" means nothing until you say it.
 

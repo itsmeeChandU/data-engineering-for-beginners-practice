@@ -1,6 +1,6 @@
 # 42. Ask another computer for data
 
-Data from outside · 5:39 · video: soon on YouTube
+Data from outside · 5:39 · [watch the video](https://youtu.be/re5DHWXp--s)
 
 Your program asks another computer for today's rates and gets a number back before it gets anything else. The number says whether to use the answer, to come back later, or to stop and look at your own question.
 

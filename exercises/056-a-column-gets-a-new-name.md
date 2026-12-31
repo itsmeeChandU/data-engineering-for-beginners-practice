@@ -1,6 +1,6 @@
 # 56. A column gets a new name
 
-Keep it running · 6:02 · video: soon on YouTube
+Keep it running · 6:02 · [watch the video](https://youtu.be/w2tr7lX3vlk)
 
 A column gets a better name, and at seven in the morning somebody's report stops. Renaming takes one second. The part that needs care is telling people, keeping both names for a while, and taking the old one away last.
 

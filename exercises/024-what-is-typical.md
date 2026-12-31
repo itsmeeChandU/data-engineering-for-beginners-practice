@@ -1,6 +1,6 @@
 # 24. What is typical?
 
-Two tables · 7:02 · video: soon on YouTube
+Two tables · 7:02 · [watch the video](https://youtu.be/JD_-PteIbLw)
 
 Seven people earn ordinary salaries, until one of them gets a million. The average salary jumps, and nobody else has a cent more. You compare the average with the one in the middle, and learn what a gap between them says.
 

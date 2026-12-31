@@ -1,6 +1,6 @@
 # 10. Will the same SQL query give the same first line without ORDER BY?
 
-Ask a table questions · 5:25 · video: soon on YouTube
+Ask a table questions · 5:25 · [watch the video](https://youtu.be/Ua8lmLcWYok)
 
 The query gave California first yesterday, and the day before. George sees no reason to doubt it, and he names the test that would change his mind. You learn when an answer needs an order and what settles a tie.
 

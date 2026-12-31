@@ -1,6 +1,6 @@
 # 27. What do they really need?
 
-Work that other people rely on · 6:11 · video: soon on YouTube
+Work that other people rely on · 6:11 · [watch the video](https://youtu.be/_-uYXdG1qCg)
 
 Emma asks for one number, and three different ones would be honest answers. One short question back saves you from building the wrong report, and three lines on paper keep the answer.
 

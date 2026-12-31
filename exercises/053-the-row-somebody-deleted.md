@@ -1,6 +1,6 @@
 # 53. The row somebody deleted
 
-Keep it running · 5:39 · video: soon on YouTube
+Keep it running · 5:39 · [watch the video](https://youtu.be/ZCro_146apY)
 
 A test charge is deleted, and days later it is back in the numbers. Nobody created it again. A late line about it arrived, and your copy no longer knew that it was gone. You learn to remember a deletion.
 

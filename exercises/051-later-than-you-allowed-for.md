@@ -1,6 +1,6 @@
 # 51. Later than you allowed for
 
-Keep it running · 5:24 · video: soon on YouTube
+Keep it running · 5:24 · [watch the video](https://youtu.be/EkqcWCao7vc)
 
 Go back a week, and one day a row comes that is eight days late. A longer reach only moves the problem. You compare every day once with the source, and each gap gets a name and an amount.
 

@@ -1,6 +1,6 @@
 # 37. Why does running a data load twice double the total?
 
-Money, and work that runs every night · 5:32 · video: soon on YouTube
+Money, and work that runs every night · 5:32 · [watch the video](https://youtu.be/41ZzrpbL_sQ)
 
 Eric has a quick idea: delete everything first, then load. It saves Monday and costs Tuesday. You build a load that takes out one day and writes it again in one go, and then you press it as often as you like.
 

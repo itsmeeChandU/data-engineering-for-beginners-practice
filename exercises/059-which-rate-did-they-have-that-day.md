@@ -1,6 +1,6 @@
 # 59. Which rate did they have that day?
 
-Show what you can do · 5:12 · video: soon on YouTube
+Show what you can do · 5:12 · [watch the video](https://youtu.be/aSxav_x3Cq8)
 
 Odile writes that she paid twice the fee she should have, and today's table agrees with her. It only knows today. You find out what was valid in March, and learn to ask of every column whether somebody will want its old value.
 

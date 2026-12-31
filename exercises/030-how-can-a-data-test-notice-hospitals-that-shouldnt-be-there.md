@@ -1,6 +1,6 @@
 # 30. How can a data test notice hospitals that shouldn't be there?
 
-Work that other people rely on · 6:00 · video: soon on YouTube
+Work that other people rely on · 6:00 · [watch the video](https://youtu.be/P4kiJR9yv9Q)
 
 Twenty hospitals stand in the report and in no hospital list. You write the question that finds them, turn it into a test whose right answer is an empty screen, and let the load ask it every time.
 

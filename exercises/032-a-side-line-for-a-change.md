@@ -1,6 +1,6 @@
 # 32. A side line for a change
 
-Work that other people rely on · 5:45 · video: soon on YouTube
+Work that other people rely on · 5:45 · [watch the video](https://youtu.be/llOywyWPnI0)
 
 You want to try four stars in place of five, and tonight's report must not notice. A branch gives you a side line for that. You switch back and forth and say each time what the file will show.
 

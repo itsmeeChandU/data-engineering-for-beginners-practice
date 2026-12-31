@@ -1,6 +1,6 @@
 # 44. Your ticket runs out in the middle
 
-Data from outside · 6:08 · video: soon on YouTube
+Data from outside · 6:08 · [watch the video](https://youtu.be/M9PWrwfEWWg)
 
 Page seven of twelve is refused, and the ticket was good a second ago. "Who are you?" and "You may not" sound alike and need different answers: one a new ticket, the other a letter.
 

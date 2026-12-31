@@ -1,6 +1,6 @@
 # 22. Two averages, two questions
 
-Two tables · 5:03 · video: soon on YouTube
+Two tables · 5:03 · [watch the video](https://youtu.be/TMBWlezQpd0)
 
 One clinic is small and does badly, one is big and does well. The average of the two rates and the rate of all patients are far apart, and both are correct. You decide which one belongs in front of whom.
 

@@ -1,6 +1,6 @@
 # 34. A payment's journey
 
-Money, and work that runs every night · 5:55 · video: soon on YouTube
+Money, and work that runs every night · 5:55 · [watch the video](https://youtu.be/XaJ-MLEU0ws)
 
 On a Friday a hundred dollars go from a customer to a shop, and on Saturday evening three books show three different amounts for it. Each book is right. You name every difference until nothing without a name is left.
 

@@ -1,6 +1,6 @@
 # 47. The nightly job is green. Why is the data still missing?
 
-Keep it running · 6:55 · video: soon on YouTube
+Keep it running · 6:55 · [watch the video](https://youtu.be/-eM5V6YtB3Q)
 
 Every night the log says OK, and one day of the week has no payments at all. The job ran to its end; that's all it ever promised. You write a check that starts from the calendar and not from the data.
 

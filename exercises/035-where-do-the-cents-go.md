@@ -1,6 +1,6 @@
 # 35. Where do the cents go?
 
-Money, and work that runs every night · 5:58 · video: soon on YouTube
+Money, and work that runs every night · 5:58 · [watch the video](https://youtu.be/mebC4Rf2s3w)
 
 Two people add up the same fees and end one cent apart. Neither made a mistake. You do both sums with your own hand, and write down in one sentence where the rounding happens from now on.
 

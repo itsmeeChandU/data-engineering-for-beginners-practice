@@ -1,6 +1,6 @@
 # 52. The diary of a database
 
-Keep it running · 6:13 · video: soon on YouTube
+Keep it running · 6:13 · [watch the video](https://youtu.be/3-YSF9Mm9Nk)
 
 The table remembers that a charge is captured, and nothing of how it got there. The database's own list of changes knows every step. You replay it on paper, line by line, and arrive where the table is.
 

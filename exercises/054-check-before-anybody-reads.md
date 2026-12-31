@@ -1,6 +1,6 @@
 # 54. Check before anybody reads
 
-Keep it running · 6:16 · video: soon on YouTube
+Keep it running · 6:16 · [watch the video](https://youtu.be/pfYlvgwvcLM)
 
 Yesterday's numbers are on the readers' screens, and today's file has one hospital twice. Nobody should see it before you do. You put new data into a back room, check it there, and open the door in one step.
 

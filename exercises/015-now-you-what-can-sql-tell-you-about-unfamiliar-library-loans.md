@@ -1,6 +1,6 @@
 # 15. Now you: what can SQL tell you about unfamiliar library loans?
 
-Ask a table questions · 6:16 · video: soon on YouTube
+Ask a table questions · 6:16 · [watch the video](https://youtu.be/0uE96MmQvq8)
 
 A library's list of loans that you've never seen, a question in everyday words, and an empty page. You plan the steps, write the query yourself and read out what each line of the answer means.
 

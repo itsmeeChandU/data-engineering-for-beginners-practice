@@ -1,6 +1,6 @@
 # 36. Which step waits for which?
 
-Money, and work that runs every night · 6:04 · video: soon on YouTube
+Money, and work that runs every night · 6:04 · [watch the video](https://youtu.be/GvuyW24NtmU)
 
 The copy arrives at 3:40, and the adding up started at 3:00. No step failed, no message came, and the total belongs to yesterday. You draw the night as cards with arrows and let steps wait for each other.
 

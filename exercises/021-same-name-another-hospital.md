@@ -1,6 +1,6 @@
 # 21. Same name, another hospital
 
-Two tables · 5:53 · video: soon on YouTube
+Two tables · 5:53 · [watch the video](https://youtu.be/jlRXmEcPDwU)
 
 Pairs of hospital names lie side by side, and you bet: one hospital or two? Some bets are lost in a way that costs a report its numbers. You learn what settles the question, and where even that stops.
 

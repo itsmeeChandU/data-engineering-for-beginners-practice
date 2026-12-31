@@ -1,6 +1,6 @@
 # 58. From a story to tables
 
-Show what you can do · 5:49 · video: soon on YouTube
+Show what you can do · 5:49 · [watch the video](https://youtu.be/-SvmSJbuwIg)
 
 Nell orders honey, bread and lemons, pays one delivery fee, and gets them in two trips. Before you draw a single table you finish the sentence "one row is one", and the fee and the driver find their own places.
 

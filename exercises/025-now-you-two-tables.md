@@ -1,6 +1,6 @@
 # 25. Now you: two tables
 
-Two tables · 6:36 · video: soon on YouTube
+Two tables · 6:36 · [watch the video](https://youtu.be/ClDLwFlXCII)
 
 Eight orders, a stack of customer cards, and an owner who wants a name beside every order. You write the join yourself, and you prove with two counts that no order was lost and none doubled.
 

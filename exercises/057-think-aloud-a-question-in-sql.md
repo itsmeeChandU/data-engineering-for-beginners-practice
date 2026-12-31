@@ -1,6 +1,6 @@
 # 57. Think aloud: a question in SQL
 
-Show what you can do · 5:42 · video: soon on YouTube
+Show what you can do · 5:42 · [watch the video](https://youtu.be/vdUaPN34Q4M)
 
 An interviewer shows a small table and asks for the best day and the average. The hands want to type. Three questions first, about a tie, a missing value and a missing row, and the query afterwards is the easy part.
 

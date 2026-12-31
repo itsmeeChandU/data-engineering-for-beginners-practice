@@ -1,6 +1,6 @@
 # 20. Which hospitals have no match in a SQL LEFT JOIN?
 
-Two tables · 6:12 · video: soon on YouTube
+Two tables · 6:12 · [watch the video](https://youtu.be/XgBV5-5L6Hk)
 
 More than two thousand hospitals have no line in the second file. That could be a broken file, or it could be exactly right. You find them, look for what they have in common, and only then decide.
 

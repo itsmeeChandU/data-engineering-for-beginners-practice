@@ -1,6 +1,6 @@
 # 49. A machine that isn't yours
 
-Keep it running · 5:57 · video: soon on YouTube
+Keep it running · 5:57 · [watch the video](https://youtu.be/y-BR3Z7-4KI)
 
 The log has a million lines and the last one says "stopped". The machine belongs to Ken, not to you. You find tonight's first wrong line, tell cause from consequence, and write a message that he can act on.
 

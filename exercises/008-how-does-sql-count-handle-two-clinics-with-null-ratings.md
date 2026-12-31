@@ -1,6 +1,6 @@
 # 8. How does SQL COUNT handle two clinics with NULL ratings?
 
-Ask a table questions · 5:28 · video: soon on YouTube
+Ask a table questions · 5:28 · [watch the video](https://youtu.be/LsZebaH9uhQ)
 
 Two clinics have an empty box where a rating should be. Somebody proposes to write a zero there, so that it looks tidy, and you see what that would do to the count and to the average.
 

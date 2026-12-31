@@ -1,6 +1,6 @@
 # 23. The number beside the rate
 
-Two tables · 6:18 · video: soon on YouTube
+Two tables · 6:18 · [watch the video](https://youtu.be/kCP36GDANo0)
 
 A report line for South Dakota says seventeen hospitals. The rate beside it was worked out from twelve. You take the line apart by hand, repair the count, and watch a state fall out of a ranking although its rate never changed.
 

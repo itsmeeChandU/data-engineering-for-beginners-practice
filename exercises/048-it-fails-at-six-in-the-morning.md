@@ -1,6 +1,6 @@
 # 48. It fails at six in the morning
 
-Keep it running · 4:54 · video: soon on YouTube
+Keep it running · 4:54 · [watch the video](https://youtu.be/egemwLxk6Kw)
 
 At six in the morning a server is busy for two minutes. One plan wakes somebody for nothing, another waits and is done before breakfast. You decide on an ordinary afternoon who gets rung, when, and why.
 

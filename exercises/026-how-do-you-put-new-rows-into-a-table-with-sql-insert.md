@@ -1,6 +1,6 @@
 # 26. How do you put new rows into a table with SQL INSERT?
 
-Two tables · 3:36 · video: soon on YouTube
+Two tables · 3:36 · [watch the video](https://youtu.be/3APtxyt_FV4)
 
 Until now you asked questions of tables that others had filled. Here you make a small one, put two rows in, and run the same line again. The table does what it's told, and that's the problem.
 

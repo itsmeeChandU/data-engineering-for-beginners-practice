@@ -1,6 +1,6 @@
 # 33. Your first pull request
 
-Work that other people rely on · 6:13 · video: soon on YouTube
+Work that other people rely on · 6:13 · [watch the video](https://youtu.be/8YFA2Cfa5cA)
 
 Eric's test passes on his laptop and fails on a clean machine. Nothing is wrong with the machine. You read his change, find what it quietly leaned on, and write the kind of question a colleague likes to get.
 

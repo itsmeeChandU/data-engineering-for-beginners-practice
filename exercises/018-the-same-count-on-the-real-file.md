@@ -1,6 +1,6 @@
 # 18. The same count on the real file
 
-Keep your work, and let a program repeat it · 7:07 · video: soon on YouTube
+Keep your work, and let a program repeat it · 7:07 · [watch the video](https://youtu.be/c1wDaO9Mm8E)
 
 The same loop runs over more than five thousand real rows, on Emma's laptop instead of Maya's. It stops at once, and the reason is where Emma stands. Then two ways of counting have to give the same answer.
 

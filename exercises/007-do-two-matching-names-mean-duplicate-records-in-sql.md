@@ -1,6 +1,6 @@
 # 7. Do two matching names mean duplicate records in SQL?
 
-Ask a table questions · 5:25 · [watch the video](https://youtu.be/JA2arddhEXY)
+Ask a table questions · 5:25 · [watch the video](https://youtu.be/71Lb4yZ67T0)
 
 Femi stands on the guest list twice, and so does Anna. Only one of the two is a mistake. You find the real double with a query, and learn what to check before anything is crossed out.
 

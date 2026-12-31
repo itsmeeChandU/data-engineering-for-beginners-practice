@@ -1,6 +1,6 @@
 # 38. The newest row of each group
 
-Money, and work that runs every night · 6:00 · video: soon on YouTube
+Money, and work that runs every night · 6:00 · [watch the video](https://youtu.be/ypzgHLcOakc)
 
 Which exchange rate is the newest for each currency? You ask for it, and max gives you two true numbers that never belonged together. Numbering the rows inside each group keeps every row whole.
 

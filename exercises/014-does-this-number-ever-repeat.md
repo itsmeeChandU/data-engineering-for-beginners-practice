@@ -1,6 +1,6 @@
 # 14. Does this number ever repeat?
 
-Ask a table questions · 4:47 · video: soon on YouTube
+Ask a table questions · 4:47 · [watch the video](https://youtu.be/aCJRkenzCf0)
 
 Two counts in one line tell you whether something repeats. They don't tell you why, and a small cinema shows how two rows with one ticket number can both be right.
 

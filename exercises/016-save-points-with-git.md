@@ -1,6 +1,6 @@
 # 16. Save points with Git
 
-Keep your work, and let a program repeat it · 6:35 · video: soon on YouTube
+Keep your work, and let a program repeat it · 6:35 · [watch the video](https://youtu.be/-KhPGp6Ay68)
 
 You delete most of a file, press save, and look at the ruin. Then one command brings the work back, because you had told Git to keep a copy. At the end you know what is in the folder and what is in the save points.
 

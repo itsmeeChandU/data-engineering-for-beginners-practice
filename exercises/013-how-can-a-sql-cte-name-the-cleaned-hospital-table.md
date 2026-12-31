@@ -1,6 +1,6 @@
 # 13. How can a SQL CTE name the cleaned hospital table?
 
-Ask a table questions · 5:41 · video: soon on YouTube
+Ask a table questions · 5:41 · [watch the video](https://youtu.be/KkBgaklJKMU)
 
 One line of SQL with brackets three deep gives the right answer, and nobody wants to touch it. You cut it into steps, give each step a name, and get the same five states.
 

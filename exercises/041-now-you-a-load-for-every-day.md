@@ -1,6 +1,6 @@
 # 41. Now you: a load for every day
 
-Money, and work that runs every night · 5:21 · video: soon on YouTube
+Money, and work that runs every night · 5:21 · [watch the video](https://youtu.be/z-Ku7X_9maw)
 
 A bus company sends a file of tickets every day, and the editor is empty. You write the load yourself, press it twice for each day, and let two counts tell whether you got it right.
 

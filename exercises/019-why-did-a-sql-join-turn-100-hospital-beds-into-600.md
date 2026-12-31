@@ -1,6 +1,6 @@
 # 19. Why did a SQL JOIN turn 100 hospital beds into 600?
 
-Two tables · 6:13 · video: soon on YouTube
+Two tables · 6:13 · [watch the video](https://youtu.be/2NWqTpJlUpE)
 
 One hundred beds stand on a hospital's card. After two tables are put together there are six hundred, and no message warned you. You count the matches first and know the size of the answer before you run it.
 

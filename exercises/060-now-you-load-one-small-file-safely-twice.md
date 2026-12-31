@@ -1,6 +1,6 @@
 # 60. Now you: load one small file safely, twice
 
-Show what you can do · 4:44 · video: soon on YouTube
+Show what you can do · 4:44 · [watch the video](https://youtu.be/FftatjvF1rE)
 
 An empty folder, a small file of temperatures, and a load that must not mind being run twice. You build it from nothing, press it again, and say what an unchanged count proves and what it leaves open.
 

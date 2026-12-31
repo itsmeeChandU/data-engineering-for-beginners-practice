@@ -1,6 +1,6 @@
 # 11. Who does this hospital SQL AVG actually describe?
 
-Ask a table questions · 4:35 · video: soon on YouTube
+Ask a table questions · 4:35 · [watch the video](https://youtu.be/AJoW8jeoXxY)
 
 Utah comes out on top, and the number is correct. Then you look at who was counted, and the sentence "Utah has the best hospitals" needs a second half.
 

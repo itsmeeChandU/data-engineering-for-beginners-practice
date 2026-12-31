@@ -1,6 +1,6 @@
 # 45. When they call you
 
-Data from outside · 5:38 · video: soon on YouTube
+Data from outside · 5:38 · [watch the video](https://youtu.be/F_f5_VePQnA)
 
 Sam pays once and his message arrives twice; Lea pays and nothing arrives. Messages from another company do both. You keep each payment number once, and find the silent one with the sender's own list.
 

@@ -1,6 +1,6 @@
 # 28. Numbers in the middle, words around them
 
-Work that other people rely on · 6:58 · video: soon on YouTube
+Work that other people rely on · 6:58 · [watch the video](https://youtu.be/7G8q34992nU)
 
 When a hospital changes its name, in a wide table that means six places to correct and one that gets forgotten. You sort the columns into two heaps, so that every fact stands in one place.
 

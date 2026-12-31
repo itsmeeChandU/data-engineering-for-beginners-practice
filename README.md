@@ -1,6 +1,6 @@
 # Data engineering for beginners: the exercises
 
-This repository holds the exercises, the solutions and everything you need to run them. The videos are on YouTube, in [this playlist](https://www.youtube.com/playlist?list=PLXIMMfijWeUs). They're being added in order, a few every day. Watch one, open its page here, and do the task on your own computer.
+This repository holds the exercises, the solutions and everything you need to run them. The videos are on YouTube, in [this playlist](https://www.youtube.com/playlist?list=PLXIMMfijWeUs). Watch one, open its page here, and do the task on your own computer.
 
 **Set up once:** download [practice.zip](https://github.com/itsmeeChandU/data-engineering-for-beginners-practice/releases/latest/download/practice.zip) and follow [the setup page](setup/1-get-ready.md). Your copy is yours: nothing you do changes anybody else's.
 
@@ -152,6 +152,10 @@ Practise talking about the work: [a mock interview for data engineers](interview
 | 58 | [From a story to tables](exercises/058-from-a-story-to-tables.md) | 5:49 |
 | 59 | [Which rate did they have that day?](exercises/059-which-rate-did-they-have-that-day.md) | 5:12 |
 | 60 | [Now you: load one small file safely, twice](exercises/060-now-you-load-one-small-file-safely-twice.md) | 4:44 |
+
+## Take part
+
+**Find the mistake.** This course was made with the help of AI, and we say so. We checked it, and something will still be wrong. [Show us where](https://github.com/itsmeeChandU/data-engineering-for-beginners-practice/issues/new/choose). We repair it, and we name you here if you like.
 
 ## Before you use it
 

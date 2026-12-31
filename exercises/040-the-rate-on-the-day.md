@@ -1,6 +1,6 @@
 # 40. The rate on the day
 
-Money, and work that runs every night · 6:11 · video: soon on YouTube
+Money, and work that runs every night · 6:11 · [watch the video](https://youtu.be/nmaPpKtqTnw)
 
 Boots are sold in May and sent back in July, and today's rate is wrong for both days. You keep every rate with the days on which it was valid, and each order finds its own.
 

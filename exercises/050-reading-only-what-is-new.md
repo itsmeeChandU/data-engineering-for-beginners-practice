@@ -1,6 +1,6 @@
 # 50. Reading only what is new
 
-Keep it running · 5:32 · video: soon on YouTube
+Keep it running · 5:32 · [watch the video](https://youtu.be/sYIv9xZ-ir8)
 
 A refund belongs to the eighth and arrives on the tenth. A load that reads only today's rows never sees it. You let the load go back two days, and find out why it may do that without counting anything twice.
 

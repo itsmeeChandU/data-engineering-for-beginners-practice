@@ -1,6 +1,6 @@
 # 43. The key in the commit
 
-Data from outside · 5:02 · video: soon on YouTube
+Data from outside · 5:02 · [watch the video](https://youtu.be/ffxwlcYFBqM)
 
 A password for a program went into this morning's saved work, and taking it out again changes nothing for anyone who already has a copy. George from security asks whether it still opens a door, and you show him.
 

@@ -1,6 +1,6 @@
 # 29. A query that stays: your first dbt model
 
-Work that other people rely on · 6:29 · video: soon on YouTube
+Work that other people rely on · 6:29 · [watch the video](https://youtu.be/jLKZOKiPQMw)
 
 Two saved queries, and the second one reads what the first has built. Run them in the wrong order and you get yesterday's answer with a straight face. A tool called dbt works out the order for you.
 

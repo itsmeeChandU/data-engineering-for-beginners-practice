@@ -1,6 +1,6 @@
 # 12. Who may be in the ranking?
 
-Ask a table questions · 6:03 · video: soon on YouTube
+Ask a table questions · 6:03 · [watch the video](https://youtu.be/JnoQ8kLNyKI)
 
 Two hospitals and one star each can put a place at the bottom of a list, or at the top. You draw a line for the smallest group before anybody sees the ranking, and then you live with it.
 

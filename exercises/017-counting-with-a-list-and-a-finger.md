@@ -1,6 +1,6 @@
 # 17. Counting with a list and a finger
 
-Keep your work, and let a program repeat it · 6:34 · video: soon on YouTube
+Keep your work, and let a program repeat it · 6:34 · [watch the video](https://youtu.be/nffIACKidwg)
 
 Before the computer counts, your finger does. You go down a list of names, look each one up on a sheet of paper, add one, and find that a five-line Python program does nothing else.
 

@@ -1,6 +1,6 @@
 # 9. Why will SQL AVG not accept this rating column?
 
-Ask a table questions · 6:55 · video: soon on YouTube
+Ask a table questions · 6:55 · [watch the video](https://youtu.be/wSijWCU4aOQ)
 
 The tool refuses to work out an average, and its message sounds like a locked door. Read word by word, it tells you which column is in the way and what to do about it.
 
