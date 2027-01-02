@@ -6,7 +6,24 @@ Everything here is invented.
 
 ## 1. A program that forgets
 
-Computer. The campsite's owner has a small program that adds up the people for each field, `practice/mixed/tally.py`. It runs without an error. In the folder `mixed`, `python tally.py` prints:
+**Run it with a click.** In Visual Studio Code, open the folder `de-course`. On the left choose **Run and Debug**, the arrow with the small bug. In the list at the top, choose this line and click the green arrow. The answer appears below, in the window's own terminal.
+
+- **mixed 2 tally.py**
+
+First time? [Run it with a click](../setup/run-it-with-a-click.md) shows each step with a picture.
+
+<details>
+<summary>The same, typed in a terminal</summary>
+
+In the folder `de-course/mixed`:
+
+```text
+python tally.py
+```
+
+</details>
+
+Computer. The campsite's owner has a small program that adds up the people for each field, `practice/mixed/tally.py`. It runs without an error. In the folder `mixed`, `tally.py` prints:
 
 ```text
 {'Elm': 4}

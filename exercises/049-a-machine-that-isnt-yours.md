@@ -8,27 +8,33 @@ The log has a million lines and the last one says "stopped". The machine belongs
 
 ## Do it yourself
 
+**Run it with a click.** In Visual Studio Code, open the folder `de-course`. On the left choose **Run and Debug**, the arrow with the small bug. In the list at the top, choose this line and click the green arrow. The answer appears below, in the window's own terminal.
+
+- **049 make_log.py**
+
+First time? [Run it with a click](../setup/run-it-with-a-click.md) shows each step with a picture.
+
 <details>
-<summary>How to run this: open the terminal</summary>
+<summary>The same, typed in a terminal</summary>
 
-First time? Do [Get ready](../setup/1-get-ready.md) once. It shows what to install. After that, each time:
+In the folder `de-course/log`:
 
-1. Open the terminal. Mac: Command and space, type `terminal`, press Enter. Windows: Start menu, type `git bash`, press Enter.
-2. Type `cd ~/de-course` and press Enter. Nothing is printed, and that's right.
-3. Now type the lines of the task, one at a time, and press Enter after each. Where a line begins with `python`, a Mac needs `python3`.
-
-If something else appears, look at "What goes wrong most often" on the page [Get ready](../setup/1-get-ready.md#what-goes-wrong-most-often).
+```text
+python make_log.py
+```
 
 </details>
 
-Computer: In `de-course/log`, type `python make_log.py`. It writes `night.log`, the log of an invented weather service, too long for reading. Tonight is 17 October 2026.
+Computer: Run **049 make_log.py**. It writes `log/night.log`, the log of an invented weather service, too long for reading. Tonight is 17 October 2026. Open the file in the editor.
 
-1. How many lines are there, and what do the last three say? (`wc -l`, `tail -n 3`)
-2. `grep` shows the lines that contain a word, and with `-n` their line numbers. Find all errors: `grep -n " error " night.log`
+1. How many lines are there, and what do the last three say? Ctrl and End takes you there, on a Mac Command and the arrow down.
+2. Find all errors: press Ctrl and F, on a Mac Command and F, and search for ` error ` with a space before and behind it. The box says how many there are, and the small arrows lead from one to the next. If the editor says that the file is very large, click **Open Anyway**.
 3. Which is the first wrong line of tonight? Which error has nothing to do with it?
 4. One of tonight's errors is the cause and the others follow from it. Which?
 5. The line before it isn't an error. What does it tell you?
 6. The machine belongs to Ken. Write him five lines. You repair nothing yourself.
+
+Such a log often lies on a machine without a window. There you type the same search, as in the video: `wc -l night.log`, `tail -n 3 night.log` and `grep -n " error " night.log`, in the folder `log`. Try it once and compare.
 
 Files: [`log/make_log.py`](../practice/log/make_log.py)
 
@@ -36,7 +42,7 @@ Files: [`log/make_log.py`](../practice/log/make_log.py)
 <summary>Open the solution when you have an answer of your own</summary>
 
 
-There are 249267 lines. The search gives five:
+There are 249267 lines. The editor counts one more, because it shows the empty place after the last line end. The search gives five:
 
 ```text
 96729:2026-06-17 03:06:40 error station west: no answer, asking again

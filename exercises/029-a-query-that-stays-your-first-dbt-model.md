@@ -8,16 +8,20 @@ Two saved queries, and the second one reads what the first has built. Run them i
 
 ## Do it yourself
 
+**Run it with a click.** In Visual Studio Code, open the folder `de-course`. On the left choose **Run and Debug**, the arrow with the small bug. In the list at the top, choose this line and click the green arrow. The answer appears below, in the window's own terminal.
+
+- **029 look.py**
+
+First time? [Run it with a click](../setup/run-it-with-a-click.md) shows each step with a picture.
+
 <details>
-<summary>How to run this: open the terminal</summary>
+<summary>The same, typed in a terminal</summary>
 
-First time? Do [Get ready](../setup/1-get-ready.md) once. It shows what to install. After that, each time:
+In the folder `de-course/dbt`:
 
-1. Open the terminal. Mac: Command and space, type `terminal`, press Enter. Windows: Start menu, type `git bash`, press Enter.
-2. Type `cd ~/de-course` and press Enter. Nothing is printed, and that's right.
-3. Now type the lines of the task, one at a time, and press Enter after each. Where a line begins with `python`, a Mac needs `python3`.
-
-If something else appears, look at "What goes wrong most often" on the page [Get ready](../setup/1-get-ready.md#what-goes-wrong-most-often).
+```text
+python look.py
+```
 
 </details>
 
@@ -26,8 +30,8 @@ Computer: Do the page [dbt](../setup/3-dbt.md) first. The folder `de-course/dbt`
 1. Open both files. Which one needs the other, and which word tells you so?
 2. In the folder `models`, make a third file, `best_and_worst.sql`. It reads from `by_rating` through `ref` and keeps the ratings '1' and '5'.
 3. Write down the order in which dbt will build the three. The alphabet would begin with yours.
-4. In the terminal go to `de-course/dbt` and type `dbt run`. Compare the order. Then `python look.py` shows the tables.
-5. Make a Git save point of the project.
+4. dbt is a tool for the terminal. In Visual Studio Code, click the folder `dbt` with the right mouse button, choose **Open in Integrated Terminal**, and type `dbt run`. Compare the order. Then `look.py` shows the tables.
+5. Make a Git save point of the project, with the clicks from "Save points with Git": open the folder `dbt` on its own, **Source Control**, **Initialize Repository**.
 
 Files: [`dbt/models/hospitals.sql`](../practice/dbt/models/hospitals.sql), [`dbt/models/by_rating.sql`](../practice/dbt/models/by_rating.sql), [`dbt/dbt_project.yml`](../practice/dbt/dbt_project.yml), [`dbt/profiles.yml`](../practice/dbt/profiles.yml), [`dbt/look.py`](../practice/dbt/look.py)
 

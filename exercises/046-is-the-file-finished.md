@@ -8,25 +8,31 @@ At three minutes past two the file ends in a clean, whole line, and more than a 
 
 ## Do it yourself
 
+**Run it with a click.** In Visual Studio Code, open the folder `de-course`. On the left choose **Run and Debug**, the arrow with the small bug. In the list at the top, choose one of these lines and click the green arrow. The answer appears below, in the window's own terminal.
+
+- **046 send_stock.py**
+- **046 wait.py**
+
+First time? [Run it with a click](../setup/run-it-with-a-click.md) shows each step with a picture.
+
 <details>
-<summary>How to run this: open the terminal</summary>
+<summary>The same, typed in a terminal</summary>
 
-First time? Do [Get ready](../setup/1-get-ready.md) once. It shows what to install. After that, each time:
+In the folder `de-course/arriving`:
 
-1. Open the terminal. Mac: Command and space, type `terminal`, press Enter. Windows: Start menu, type `git bash`, press Enter.
-2. Type `cd ~/de-course` and press Enter. Nothing is printed, and that's right.
-3. Now type the lines of the task, one at a time, and press Enter after each. Where a line begins with `python`, a Mac needs `python3`.
-
-If something else appears, look at "What goes wrong most often" on the page [Get ready](../setup/1-get-ready.md#what-goes-wrong-most-often).
+```text
+python send_stock.py
+python wait.py
+```
 
 </details>
 
-Computer: You need two terminal windows, both in `de-course/arriving`. The first plays a warehouse that copies its list slowly, the second is your program.
+Computer: The programs are in `de-course/arriving`. The first plays a warehouse that copies its list slowly, the second is yours.
 
-1. In the first type `python send_stock.py`. While it runs, count twice in the second: `wc -l stock.csv`.
-2. Open `wait.py` and look at `may_start`. When does it start now, and with how many lines?
+1. Run **046 send_stock.py**. While it runs, open `arriving/stock.csv` in the editor. It grows while you look. Press Ctrl and End, on a Mac Command and the arrow down: how many lines are there, and how many a few seconds later?
+2. Open `arriving/wait.py` and look at `may_start`. When does it start now, and with how many lines?
 3. Repair it. It may start only when the done file is there and its number fits your own count. Think of the header.
-4. Start the warehouse again and, right after it, `python wait.py`.
+4. Start the warehouse again and, right after it, **046 wait.py**.
 5. One night the done file says 300 and you count 280 lines. What should the program do?
 
 Files: [`arriving/send_stock.py`](../practice/arriving/send_stock.py), [`arriving/wait.py`](../practice/arriving/wait.py)
@@ -35,7 +41,7 @@ Files: [`arriving/send_stock.py`](../practice/arriving/send_stock.py), [`arrivin
 <summary>Open the solution when you have an answer of your own</summary>
 
 
-The count grows while you watch. As the program stands, it begins as soon as there is a single line.
+The count grows while you watch. The editor always shows one line more than the file has, the empty place after the last line end. As the program stands, it begins as soon as there is a single line.
 
 ```python
 def may_start(lines, done):

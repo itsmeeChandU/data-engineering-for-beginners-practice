@@ -8,16 +8,27 @@ The same loop runs over more than five thousand real rows, on Emma's laptop inst
 
 ## Do it yourself
 
+**Run it with a click.** In Visual Studio Code, open the folder `de-course`. On the left choose **Run and Debug**, the arrow with the small bug. In the list at the top, choose one of these lines and click the green arrow. The answer appears below, in the window's own terminal.
+
+- **018 count.py, started in counting**
+- **018 count.py, started in data**
+
+First time? [Run it with a click](../setup/run-it-with-a-click.md) shows each step with a picture.
+
 <details>
-<summary>How to run this: open the terminal</summary>
+<summary>The same, typed in a terminal</summary>
 
-First time? Do [Get ready](../setup/1-get-ready.md) once. It shows what to install. After that, each time:
+In the folder `de-course/counting`:
 
-1. Open the terminal. Mac: Command and space, type `terminal`, press Enter. Windows: Start menu, type `git bash`, press Enter.
-2. Type `cd ~/de-course` and press Enter. Nothing is printed, and that's right.
-3. Now type the lines of the task, one at a time, and press Enter after each. Where a line begins with `python`, a Mac needs `python3`.
+```text
+python count.py
+```
 
-If something else appears, look at "What goes wrong most often" on the page [Get ready](../setup/1-get-ready.md#what-goes-wrong-most-often).
+In the folder `de-course/counting/data`:
+
+```text
+python ../count.py
+```
 
 </details>
 
@@ -39,10 +50,10 @@ Leave the terminal window open while you work. To stop, click into it and press 
 
 Computer: Your copy of the program is in `de-course/counting`, with the file it reads one folder deeper, in `data`.
 
-1. In the terminal: `cd ~/de-course/counting`, then `python count.py` (on a Mac `python3 count.py`). What is the last line of the message?
-2. Go to the folder where the file is and run the program from there: `cd data`, then `python ../count.py`.
-3. Change the program so that it counts cities. The column has a slash in its name; copy it from the first line of the file.
-4. Look for HOUSTON in what it prints. Then ask the query tool for the same number.
+1. Open `counting/count.py` and read it. Then run **018 count.py, started in counting**. What is the last line of the message?
+2. Now the same program, started in the folder where the file is: **018 count.py, started in data**. What is different?
+3. Change the program so that it counts cities, and save it. The column has a slash in its name; copy it from the first line of the file.
+4. Look for HOUSTON in what it prints: click into the terminal and press Ctrl and F, on a Mac Command and F. Then ask the query tool for the same number.
 5. Both say the same. Does that prove that Houston in Texas has that many hospitals?
 
 Files: [`counting/count.py`](../practice/counting/count.py), [`counting/data/hospitals.csv`](../practice/counting/data/hospitals.csv)

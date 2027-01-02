@@ -8,36 +8,44 @@ Your program asks another computer for today's rates and gets a number back befo
 
 ## Do it yourself
 
+**Run it with a click.** In Visual Studio Code, open the folder `de-course`. On the left choose **Run and Debug**, the arrow with the small bug. In the list at the top, choose one of these lines and click the green arrow. The answer appears below, in the window's own terminal.
+
+- **042 practice_server.py**
+- **042 ask.py /rates**
+- **042 ask.py /busy**
+- **042 ask.py /too-fast**
+- **042 ask.py /ratse**
+- **042 ask.py /rates-tonight**
+
+First time? [Run it with a click](../setup/run-it-with-a-click.md) shows each step with a picture.
+
 <details>
-<summary>How to run this: open the terminal</summary>
+<summary>The same, typed in a terminal</summary>
 
-First time? Do [Get ready](../setup/1-get-ready.md) once. It shows what to install. After that, each time:
+In the folder `de-course/server`:
 
-1. Open the terminal. Mac: Command and space, type `terminal`, press Enter. Windows: Start menu, type `git bash`, press Enter.
-2. Type `cd ~/de-course` and press Enter. Nothing is printed, and that's right.
-3. Now type the lines of the task, one at a time, and press Enter after each. Where a line begins with `python`, a Mac needs `python3`.
-
-If something else appears, look at "What goes wrong most often" on the page [Get ready](../setup/1-get-ready.md#what-goes-wrong-most-often).
+```text
+python practice_server.py
+python ask.py /rates
+python ask.py /busy
+python ask.py /too-fast
+python ask.py /ratse
+python ask.py /rates-tonight
+```
 
 </details>
 
-Computer: You need two terminal windows, both in `de-course/server`.
+Computer: The programs are in `de-course/server`. One plays the other computer, the second is yours.
 
-On Windows, type this line in the second window before you begin. Nothing is printed, and that's right. A Mac doesn't need it.
-
-```text
-export MSYS_NO_PATHCONV=1
-```
-
-Without it, Git Bash takes `/rates` for a folder on your computer, and `ask.py` stops with an error that names `InvalidURL`. The line counts until you close the window.
-
-1. In the first, type `python practice_server.py`. It runs on your own computer, so nobody else is bothered.
-2. In the second, type `python ask.py /rates`, then the same with `/busy`, `/too-fast` and `/ratse`. The last one is a typing mistake, on purpose.
+1. Run **042 practice_server.py**. It runs on your own computer, so nobody else is bothered. Leave it running.
+2. Now run **042 ask.py /rates**, and then the lines with `/busy`, `/too-fast` and `/ratse`. The last one is a typing mistake, on purpose.
 3. One of these answers is treated wrongly. Which one, and what does the program waste?
-4. Open `ask.py` and repair the function `decide`, so that it chooses between "use it", "ask again later" and "stop".
+4. Open `server/ask.py` and repair the function `decide`, so that it chooses between "use it", "ask again later" and "stop". Save it.
 5. Try `/rates-tonight`. The server is busy twice there. After how many seconds do you have the rates?
 
-Ctrl and C ends the server.
+The red square in the bar at the top ends the server.
+
+If you'd rather type: on Windows, Git Bash takes `/rates` for a folder on your computer, and `ask.py` stops with an error that names `InvalidURL`. Type `export MSYS_NO_PATHCONV=1` once in that window before you begin.
 
 Files: [`server/practice_server.py`](../practice/server/practice_server.py), [`server/ask.py`](../practice/server/ask.py)
 
@@ -57,7 +65,7 @@ def decide(number):
     return "stop"
 ```
 
-Now `python ask.py /ratse` says:
+Now `ask.py /ratse` says:
 
 ```text
 try 1: 404 -> stop

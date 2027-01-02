@@ -8,33 +8,31 @@ You want to try four stars in place of five, and tonight's report must not notic
 
 ## Do it yourself
 
+Computer: Make a new folder `hours` in `de-course` and open it in Visual Studio Code with **File**, **Open Folder**. On the left click **Source Control**, then **Initialize Repository**.
+
+1. Make a file `hours.txt` with one line, `Open Monday to Friday, 9 to 17`. Save it, click the plus sign, write a message, and click **Commit**.
+2. Start a side line: at the bottom left stands `main`. Click it, choose **Create new branch...**, type `saturday` and press Enter. Change the line to `Open Monday to Saturday, 9 to 17`, save, and commit with the message `Open on Saturday`.
+3. Click `saturday` at the bottom left and choose `main`. Before you look: what does the file say now?
+4. Now stay on main, write `Open every day` into the file, save, and don't commit. Click `main` and choose `saturday`. What does the window ask, and what does it protect? Choose **Cancel**.
+5. Put the file back with the curved arrow, **Discard Changes**. Then bring Saturday into main: click the three dots beside the word **Changes** in Source Control, then **Branch**, **Merge...**, and choose `saturday`.
+
 <details>
-<summary>How to run this: open the terminal</summary>
-
-First time? Do [Get ready](../setup/1-get-ready.md) once. It shows what to install. After that, each time:
-
-1. Open the terminal. Mac: Command and space, type `terminal`, press Enter. Windows: Start menu, type `git bash`, press Enter.
-2. Type `cd ~/de-course` and press Enter. Nothing is printed, and that's right.
-3. Now type the lines of the task, one at a time, and press Enter after each. Where a line begins with `python`, a Mac needs `python3`.
-
-If something else appears, look at "What goes wrong most often" on the page [Get ready](../setup/1-get-ready.md#what-goes-wrong-most-often).
-
-</details>
-
-Computer: In the terminal:
+<summary>The same, typed in a terminal, as in the video</summary>
 
 ```text
-cd ~/de-course
-mkdir hours
-cd hours
+cd ~/de-course/hours
 git init -b main
+git add hours.txt
+git commit -m "Opening hours"
+git switch -c saturday
+git commit -am "Open on Saturday"
+git switch main
+git switch saturday
+git restore hours.txt
+git merge saturday
 ```
 
-1. Make a file `hours.txt` with one line, `Open Monday to Friday, 9 to 17`. Add it and commit it.
-2. Start a side line: `git switch -c saturday`. Change the line to `Open Monday to Saturday, 9 to 17`, save, and commit with `git commit -am "Open on Saturday"`.
-3. Type `git switch main`. Before you look: what does the file say now? Check with `cat hours.txt`.
-4. Now stay on main, write `Open every day` into the file, save, and don't commit. Type `git switch saturday`. What does Git do, and what does it protect?
-5. Put the file back, then bring Saturday into main.
+</details>
 
 <details>
 <summary>Open the solution when you have an answer of your own</summary>
@@ -42,7 +40,7 @@ git init -b main
 
 On main the file says `Open Monday to Friday, 9 to 17`. Your Saturday isn't lost. It lies in the save point of the side line, and the one file in the folder shows the version of the line you're standing on.
 
-In step 4 Git refuses:
+In step 4 a window says "Your local changes would be overwritten by checkout." In the terminal Git refuses with the same words:
 
 ```text
 error: Your local changes to the following files would be overwritten by checkout:
@@ -51,11 +49,11 @@ Please commit your changes or stash them before you switch branches.
 Aborting
 ```
 
-"Open every day" is in no save point. Switching would have written over it, and there would be no way back. So you decide first: `git restore hours.txt` throws it away.
+"Open every day" is in no save point. Switching would have written over it, and there would be no way back. Be careful with the button **Force Checkout**: it switches all the same and throws your line away. So you decide first, and **Cancel** gives you the time for it.
 
-Then `git merge saturday` on main. Git says "Fast-forward", and `cat hours.txt` shows Saturday. `git log --oneline` lists two save points.
+After the merge the file on main shows Saturday, and under **Graph** stand two save points. In the terminal Git calls this "Fast-forward": main had nothing new of its own and only moved along.
 
-If switching worked in step 4 without a word, you had probably not saved the file in the editor.
+If switching worked in step 4 without a question, you had probably not saved the file.
 
 </details>
 

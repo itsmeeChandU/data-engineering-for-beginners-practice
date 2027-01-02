@@ -1,0 +1,289 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "018 count.py, started in counting",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/counting/count.py",
+      "cwd": "${workspaceFolder}/counting",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "018 count.py, started in data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/counting/count.py",
+      "cwd": "${workspaceFolder}/counting/data",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "029 look.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/dbt/look.py",
+      "cwd": "${workspaceFolder}/dbt",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "030 query.py fresh",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/query.py",
+      "args": [
+        "fresh"
+      ],
+      "cwd": "${workspaceFolder}",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "042 practice_server.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/practice_server.py",
+      "cwd": "${workspaceFolder}/server",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "042 ask.py /rates",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/ask.py",
+      "args": [
+        "/rates"
+      ],
+      "cwd": "${workspaceFolder}/server",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "042 ask.py /busy",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/ask.py",
+      "args": [
+        "/busy"
+      ],
+      "cwd": "${workspaceFolder}/server",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "042 ask.py /too-fast",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/ask.py",
+      "args": [
+        "/too-fast"
+      ],
+      "cwd": "${workspaceFolder}/server",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "042 ask.py /ratse",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/ask.py",
+      "args": [
+        "/ratse"
+      ],
+      "cwd": "${workspaceFolder}/server",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "042 ask.py /rates-tonight",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/ask.py",
+      "args": [
+        "/rates-tonight"
+      ],
+      "cwd": "${workspaceFolder}/server",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "046 send_stock.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/arriving/send_stock.py",
+      "cwd": "${workspaceFolder}/arriving",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "046 wait.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/arriving/wait.py",
+      "cwd": "${workspaceFolder}/arriving",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "049 make_log.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/log/make_log.py",
+      "cwd": "${workspaceFolder}/log",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    },
+    {
+      "name": "mixed 2 tally.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/mixed/tally.py",
+      "cwd": "${workspaceFolder}/mixed",
+      "noDebug": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "windows": {
+        "python": "python"
+      },
+      "osx": {
+        "python": "python3"
+      },
+      "linux": {
+        "python": "python3"
+      }
+    }
+  ]
+}
